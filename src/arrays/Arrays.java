@@ -19,13 +19,19 @@ public class Arrays {
         System.out.print("Enter size: ");
         int size = sc.nextInt();
         int[] num = new int[size];
-        //For input elements of array
+        //For input
         for(int i=0; i<size; i++){
             num[i] = sc.nextInt();
         }
-        // for displaying array element
+        System.out.print("Enter the value of x: ");
+        int x = sc.nextInt();
+        // for output
         for(int i=0; i<size; i++){
-            System.out.println(num[i]);
+//            System.out.println(num[i]);
+            if(num[i]==x){
+                System.out.println("x found at index: "+i);
+            }
         }
+
     }
 }
